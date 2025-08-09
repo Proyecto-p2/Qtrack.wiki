@@ -64,3 +64,31 @@
 
 
 
+# 2. Exploración de antecedentes 
+
+
+* 1. Jira
+Descripción: Plataforma líder en gestión ágil, seguimiento de incidencias, sprints, backlogs y reportes totalmente personalizables.
+
+Diferenciador con nuestra solución: Jira es muy potente para gestión de tareas y seguimiento, pero no está especializada en medir productividad individual/colectiva por contribución ni generar alertas tempranas basadas en carga y costos como planeas implementar.
+
+URL: https://www.atlassian.com/es/software/jira
+
+* 2. Asana
+
+Descripción: Herramienta flexible de gestión de trabajo, con vistas estilo Kanban, línea de tiempo, reportes, automatizaciones e IA aplicada a recomendaciones y seguimiento de metas.
+
+Diferenciador: Asana ofrece una interfaz intuitiva y visual, ideal para gestión de tareas, pero no mide métricas específicas como el impacto de objetivos planeados vs no planeados, ni productividad por línea de conocimiento.
+
+URL: https://asana.com/es
+
+3. Shortcut
+
+Descripción: Software de gestión ágil con enfoque en historias de usuario, sprints, roadmaps, objetivos (Objetives/Key Results) y documentación interna integrada. Incluye un asistente IA que genera tareas automáticamente.
+
+Diferenciador: Shortcut conecta objetivos estratégicos con tareas y permite documentación integrada, pero no está diseñado para alertas de costos, ni evaluación detallada de aporte individual vs colectivo por talento como nuestro sistema.
+
+URL:https://www.shortcut.com/
+
+
+
