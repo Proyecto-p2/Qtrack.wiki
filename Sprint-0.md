@@ -78,11 +78,65 @@ Diagrama de contexto:
 https://www.mermaidchart.com/play?utm_source=mermaid_js&utm_medium=editor_selection&utm_campaign=playground#pako:eNp9kMtOAjEUhl_lZPajgaUxJsMkA5OAAo1xUVwc2gKjnZb0ohLjw7h07SPwYnZmIDSQeFb9zn9u_T8TprlIbpKV1O9sg8bBeL5QEML65drgdgOP1qOptO3STWQ043WlKusMcm2eT8qAHqqBC7DCvFUsvCeVqJemzbH9j_QSo5acTh_gGrJ1JQXkGtnmIArFF-rsFhJ2ihrpVKLDlTY1wiwcwV6jgQUtjFYuDf0wF8hcpA3pIBS30r34cFcvNhJHQbSiuZKj0xYmOzIbR3pJJ_tf7mX7kTL758xSrQyKYI9nzhs8jSA9ShpXgmvChlaQCMovRWPAE4l2kT6d5hZ2sNXG7b9dMMdeLswgTe-g6GAQQ36EDosWhx0MWxjFUJ4Kb9MmQfpH-cC9jkdnXEacfP0B1Dis4w
 
 
+# 4. Descripción del proceso de interacción
+
+Nuestros 3 roles (Admin, Agile Coach y miembro de célula), interactúan de la siguiente manera:
+
+* Administrador
+
+> Ingresa al sistema con credenciales de administrador.
+
+> Crea las tablas y estructuras necesarias para registrar tribus.
+
+> Habilita y configura módulos para que PO y Agile Coach puedan iniciar trazabilidad.
+
+> Gestiona permisos de usuarios y define qué funciones estarán disponibles para cada rol.
+
+> Supervisa que la información ingresada esté completa y actualizada.
+
+Flujo de acciones:
+
+Inicio de sesión → 2. Crear/gestionar tablas → 3. Registrar tribus → 4. Configurar permisos → 5. Guardar y cerrar sesión.
 
 
+* Agile Coach
+
+> Inicia sesión como Agile Coach.
+
+> Registra su célula en el sistema, asignándola a una tribu existente.
+
+> Ingresa datos como integrantes, líneas de conocimiento, roles.
+
+> Define los puntos de sprint para cada sprint.
+
+> Registra cuántos sprints tendrá cada Q (quarter).
+
+> Guarda y actualiza datos cuando hay cambios en el equipo o en la planificación.
+
+Flujo de acciones:
+
+Inicio de sesión → 2. Seleccionar tribu → 3. Registrar célula → 4. Agregar integrantes y líneas de conocimiento → 5. Configurar sprints y Q → 6. Guardar cambios.
 
 
+*  Miembro de la célula
+
+> Inicia sesión como miembro.
+
+> Accede a su panel personal para ver métricas de productividad.
+
+> Consulta sus datos de rendimiento y objetivos asignados.
+
+> Registra diariamente qué objetivos cumplió y cuáles no.
+
+> Puede ver un historial de su productividad y comparativa con el promedio de la célula.
+
+Flujo de acciones:
+
+Inicio de sesión → 2. Acceder a panel → 3. Revisar métricas → 4. Registrar objetivos cumplidos → 5. Guardar.
 
 
+Diagrama de flujo: 
+
+https://www.mermaidchart.com/app/projects/ef2b81d5-af53-40b4-9744-f14a5cc13b8a/diagrams/5a8236aa-2bd5-4356-9a22-c63c98b48aa3/version/v0.1/edit
 
 
