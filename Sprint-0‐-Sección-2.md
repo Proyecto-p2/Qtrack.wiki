@@ -82,7 +82,7 @@ Diferenciador: Asana ofrece una interfaz intuitiva y visual, ideal para gestión
 
 URL: https://asana.com/es
 
-3. Shortcut
+* 3. Shortcut
 
 Descripción: Software de gestión ágil con enfoque en historias de usuario, sprints, roadmaps, objetivos (Objetives/Key Results) y documentación interna integrada. Incluye un asistente IA que genera tareas automáticamente.
 
