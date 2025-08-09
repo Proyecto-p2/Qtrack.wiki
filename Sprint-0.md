@@ -140,3 +140,41 @@ Diagrama de flujo:
 https://www.mermaidchart.com/app/projects/ef2b81d5-af53-40b4-9744-f14a5cc13b8a/diagrams/5a8236aa-2bd5-4356-9a22-c63c98b48aa3/version/v0.1/edit
 
 
+# 5. Glosario de términos
+
+
+* Administrador: Rol dentro del sistema con permisos completos para configurar, crear tablas, registrar tribus, gestionar accesos y garantizar que la estructura de datos esté lista para el trabajo de Agile Coach y miembros de las células.
+
+* Agile Coach: Persona encargada de registrar y gestionar una célula, incluyendo la asignación de integrantes, definición de líneas de conocimiento, configuración de puntos de sprint y cantidad de sprints por Q.
+
+* Miembro de la célula: Integrante de un equipo ágil (célula) que registra objetivos cumplidos, consulta sus métricas y contribuye a la productividad del equipo.
+
+* Célula: Equipo ágil que forma parte de una tribu, con objetivos y responsabilidades específicas dentro de un proyecto.
+
+* Tribu: Conjunto de células que comparten un objetivo estratégico común.
+
+* Línea de conocimiento: Área de especialización de un integrante de la célula (por ejemplo: desarrollo backend, frontend, automatización, etc.).
+
+* Sprint: Periodo de trabajo definido (generalmente dos semanas) en el que se completan tareas planificadas para alcanzar objetivos específicos.
+
+* Q (Quarter): Trimestre de trabajo que agrupa varios sprints.
+
+* Puntos de sprint: Unidad de medida que representa el esfuerzo estimado para completar tareas dentro de un sprint.
+
+* OKR (Objectives and Key Results): Metodología para establecer objetivos y medir resultados clave, utilizada para evaluar el rendimiento y el progreso hacia metas estratégicas.
+
+* Sizing: Proceso de estimación del esfuerzo necesario para completar tareas, clasificadas como de esfuerzo alto, medio o bajo.
+
+* Subejecución: Situación en la que una célula o talento no completa las tareas planificadas para un sprint.
+
+* Desenfoque: Trabajo realizado que no estaba incluido en la planificación inicial del sprint.
+
+* Adaptación: Actividades no planeadas que surgen durante el sprint y que deben ser incorporadas.
+
+* Foco: Actividades planeadas inicialmente para un sprint.
+
+* Productividad colectiva: Rendimiento medido a nivel de equipo (célula o tribu).
+
+* Productividad individual: Rendimiento medido por cada integrante de la célula, según sus tareas y objetivos cumplidos.
+
+* Alertas tempranas: Notificaciones automáticas que advierten sobre problemas potenciales como subejecución, sobrecarga o costos elevados.
