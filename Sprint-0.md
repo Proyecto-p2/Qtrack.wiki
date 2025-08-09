@@ -1,6 +1,6 @@
 ¡Bienvenido a la wiki de QTrack!
 
-# Sprint 0
+# Sección 1
 
 # 1. Descripción del problema y su solución software
 
