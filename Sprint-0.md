@@ -26,3 +26,14 @@ La solución propuesta es una plataforma inteligente de gestión y análisis de 
 8. Carga de archivos con la planificación por sprint y por talento para facilitar la integración de datos.
 
 Con estas capacidades, la herramienta permitirá obtener métricas precisas, generar informes y alertas en tiempo real, y alinear la operación diaria de las células con los objetivos estratégicos de la organización, optimizando la productividad y controlando los costos.
+
+
+# 2. Roles en el equipo
+
+Sara Pineda Luján ([spinedal@eafit.edu.co](mailto:spinedal@eafit.edu.co)): BackEnd Developer
+
+Samuel Valencia Loaiza ([svalenci41@eafit.edu.co](mailto:svalenci41@eafit.edu.co)): FrontEnd Developer
+
+James Andrey Valencia Cano ([javalenci6@eafit.edu.co](mailto:javalenci6@eafit.edu.co)): UX
+
+Juan Pablo Jiménez Quiroz ([jpjimenezq@eafit.edu.co](mailto:jpjimenezq@eafit.edu.co)): Tester
