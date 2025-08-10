@@ -126,5 +126,163 @@ Volumen histórico anual: Aproximadamente 200.000 registros (incluyendo métrica
 
 # 3. Modelado del dominio
 
+## Principales entidades que actúan en el sistema: 
+
+1. Usuario
+
+* Persona que interactúa con el sistema.
+
+* Atributos: id, nombre, correo, rol, contraseñaHash.
+
+*Roles: Administrador, Agile Coach, Miembro de la célula.
+
+2. Tribu
+
+* Conjunto de células con objetivos comunes.
+
+* Atributos: id, nombre, descripcion, lider.
+
+3. Célula
+
+* Equipo de trabajo dentro de una tribu.
+
+- Atributos: id, nombre, tribuId.
+
+4. Integrante
+
+* Miembro de una célula con una capacidad asignada y línea de conocimiento.
+
+* Atributos: id, nombre, celulaId, capacidadAsignada, tareas asignadas, línea de conocimiento.
+
+5. Línea de Conocimiento
+
+* Especialidad o área de conocimiento de un integrante.
+
+* Atributos: id, nombre, descripcion, integrantes
+
+6. Q (Quarter)
+
+* Periodo de tiempo compuesto por varios sprints.
+
+* Atributos: id, fechaInicio, fechaFin, numeroSprints.
+
+7. Sprint
+
+* Ciclo de trabajo con objetivos planeados.
+
+* Atributos: id, fechaInicio, fechaFin, puntosPlaneados, puntosRealizados.
+
+8. Ítem
+
+* Tarea o historia de usuario asignada a un integrante.
+
+* Atributos: id, titulo, categoriaEsfuerzo, tipo (planeado/no planeado).
+
+9. Registro de Productividad
+
+* Datos que relacionan el trabajo planeado y ejecutado para calcular rendimiento.
+
+*Atributos: id, integranteId, sprintId, puntosCompletados, puntosPlaneados, rendimientoPorcentaje.
+
+10. Alerta
+
+* Notificación de condiciones especiales como subejecución, sobrecarga o costos excesivos.
+
+* Atributos: id, tipo, mensaje, fecha, estado.
+
+Diagrama de clases: https://www.mermaidchart.com/app/projects/ef2b81d5-af53-40b4-9744-f14a5cc13b8a/diagrams/d1f4d1ed-ddda-4426-9182-2fd2c84d777e/version/v0.1/edit
+
+# 4. Descripción de los componentes del sistema
+
+El sistema estará dividido en componentes modulares que trabajarán de forma integrada bajo una arquitectura cliente-servidor con persistencia en base de datos y soporte para analítica de rendimiento.
+
+1. Frontend (Interfaz de Usuario)
+Función: Permitir la interacción directa del usuario con el sistema, mostrando datos, métricas y permitiendo el ingreso de información según el rol.
+
+Subcomponentes: 
+Módulo de Autenticación: Formulario de login y gestión de sesiones.
+
+Panel de Administración: Gestión de tribus, células, integrantes y sprints.
+
+Dashboard de Rendimiento: Visualización de KPIs, alertas y reportes.
+
+Módulo de Registro de Objetivos: Para que los miembros actualicen tareas y objetivos cumplidos.
+
+Tecnologías:
+
+Lenguaje: JavaScript/TypeScript
+
+Framework: React.js
+
+Bibliotecas: Chart.js / Recharts (gráficas), TailwindCSS (estilos), Axios (consumo de API).
+
+2. Backend (Lógica de Negocio y API)
+
+Función: Gestionar la lógica del sistema, procesar los datos y exponer APIs para el frontend.
+
+Subcomponentes:
+
+Módulo de Gestión de Usuarios y Roles: Control de accesos y permisos.
+
+Módulo de Productividad: Cálculo de rendimiento individual y colectivo.
+
+Módulo de Gestión de Sprints y Q: Creación, modificación y asignación.
+
+Módulo de Alertas: Generación de notificaciones por bajo rendimiento, sobrecarga o costos.
+
+Módulo de Proyecciones con IA: Predicciones de desempeño futuro.
+
+Tecnologías:
+
+Lenguaje: JavaScript/TypeScript
+
+Framework: Next.js (con API Routes) o Node.js con Express
+
+IA: TensorFlow.js o integración con Python vía microservicio Flask.
+
+3. Base de Datos
+Función: Almacenar toda la información persistente del sistema.
+
+Subcomponentes:
+
+Tablas de Usuarios, Tribus, Células, Integrantes, Líneas de Conocimiento, Sprints, Items, Registros de Productividad y Alertas.
+
+Procedimientos almacenados: Cálculo de métricas y filtros.
+
+Tecnologías:
+
+Motor: MySQL
+
+4. Subsistema de Autenticación y Seguridad
+
+Función: Proteger el acceso al sistema y garantizar que los datos se transmitan y almacenen de forma segura.
+
+Tecnologías:
+BCrypt para encriptar contraseñas.
+
+5. Subsistema de Reportes y Visualización
+Función: Generar informes dinámicos y gráficos interactivos de rendimiento.
+
+Tecnologías:
+
+Bibliotecas gráficas: Chart.js, Recharts.
+
+Exportación: PDF (ReportLab o jsPDF) y Excel (SheetJS).
+
+6. Subsistema de Notificaciones y Alertas
+Función: Enviar alertas automáticas a Agile Coach y Administrador cuando se detecte bajo rendimiento, sobrecarga o problemas de costos.
+
+Tecnologías:
+
+Notificaciones en tiempo real: WebSockets (Socket.IO).
+
+Correo electrónico: Nodemailer.
+
+
+# 5. Diagrama de componentes del sistema
+
+Link: https://www.mermaidchart.com/app/projects/859ac1c9-32ab-4edb-bb6c-0a60e1e80826/diagrams/06a7a994-fd62-42e2-a17a-bddb8c027f87/version/v0.1/edit
+
+
 
 
