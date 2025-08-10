@@ -51,5 +51,80 @@ El MVP se centrará en desarrollar una versión funcional básica de la solució
 
 # 2. Dimensiones del sistema y requisitos no funcionales
 
+## Dimensiones del sistema
+
+1. Tiempos esperados en el sistema
+
+Tiempo de respuesta promedio: < 2 segundos para consultas y visualización de datos.
+
+Tiempo máximo de carga de reportes grandes: < 5 segundos para reportes con más de 10.000 registros.
+
+Tiempo de autenticación: < 2 segundos desde el inicio de sesión hasta el acceso a la vista inicial.
+
+2. Cantidad estimada de usuarios
+
+Usuarios concurrentes: 50 – 100 en horas pico.
+
+Usuarios totales registrados: Entre 300 y 500 (incluyendo todas las tribus y células de la organización en la fase inicial).
+
+Distribución de roles:
+
+10% Administradores
+
+20% Agile Coaches
+
+70% Miembros de células
+
+3. Carga esperada del sistema
+
+Peticiones por segundo: Promedio de 5–10 solicitudes/segundo en horario laboral.
+
+Volumen diario de datos ingresados: 200–500 registros nuevos (objetivos, métricas, actualizaciones).
+
+Volumen histórico anual: Aproximadamente 200.000 registros (incluyendo métricas por sprint, datos de usuarios y reportes).
+
+
+
+## # Requisitos no funcionales:
+
+* Rendimiento
+- Respuesta en tiempo real para consultas y generación de métricas.
+
+- Escalabilidad horizontal para aumentar capacidad si crece el número de usuarios.
+
+* Seguridad
+-Autenticación con usuario y contraseña cifrada.
+
+-Control de accesos basado en roles (RBAC).
+
+-Comunicación cifrada con HTTPS/TLS 1.2 o superior.
+
+- Políticas de sesión segura con expiración automática.
+
+* Usabilidad
+- Interfaz responsiva y accesible desde desktop y dispositivos móviles.
+
+- Navegación intuitiva con menús claros por rol.
+
+- Tableros con visualización gráfica de datos clave.
+
+* Accesibilidad
+- Cumplimiento con estándar WCAG 2.1 nivel AA. (Personas con discapacidad)
+
+- Contrastes de color y tipografía legible para personas con visión reducida.
+
+* Disponibilidad
+- Uptime mínimo del 99.5% mensual.
+
+- Capacidad de recuperación ante fallos en menos de 1 hora.
+
+* Mantenibilidad
+- Código modular para facilitar actualizaciones.
+
+-Documentación interna y en la Wiki de GitHub.
+
+
+# 3. Modelado del dominio
+
 
 
