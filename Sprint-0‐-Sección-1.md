@@ -1,4 +1,4 @@
-¡Bienvenido a la wiki de QTrack!
+![alt](url)¡Bienvenido a la wiki de QTrack!
 
 # Sección 1
 
@@ -75,7 +75,7 @@ Juan Pablo Jiménez Quiroz ([jpjimenezq@eafit.edu.co](mailto:jpjimenezq@eafit.ed
 
 Diagrama de contexto:
 
-https://www.mermaidchart.com/play?utm_source=mermaid_js&utm_medium=editor_selection&utm_campaign=playground#pako:eNp9kMtOAjEUhl_lZPajgaUxJsMkA5OAAo1xUVwc2gKjnZb0ohLjw7h07SPwYnZmIDSQeFb9zn9u_T8TprlIbpKV1O9sg8bBeL5QEML65drgdgOP1qOptO3STWQ043WlKusMcm2eT8qAHqqBC7DCvFUsvCeVqJemzbH9j_QSo5acTh_gGrJ1JQXkGtnmIArFF-rsFhJ2ihrpVKLDlTY1wiwcwV6jgQUtjFYuDf0wF8hcpA3pIBS30r34cFcvNhJHQbSiuZKj0xYmOzIbR3pJJ_tf7mX7kTL758xSrQyKYI9nzhs8jSA9ShpXgmvChlaQCMovRWPAE4l2kT6d5hZ2sNXG7b9dMMdeLswgTe-g6GAQQ36EDosWhx0MWxjFUJ4Kb9MmQfpH-cC9jkdnXEacfP0B1Dis4w
+<img width="3840" height="1057" alt="Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-08-11-222645" src="https://github.com/user-attachments/assets/0ded4ff3-9b2e-4052-a577-055dd5626208" />
 
 
 # 4. Descripción del proceso de interacción
@@ -137,7 +137,7 @@ Inicio de sesión → 2. Acceder a panel → 3. Revisar métricas → 4. Registr
 
 Diagrama de flujo: 
 
-https://www.mermaidchart.com/app/projects/ef2b81d5-af53-40b4-9744-f14a5cc13b8a/diagrams/5a8236aa-2bd5-4356-9a22-c63c98b48aa3/version/v0.1/edit
+<img width="3817" height="3840" alt="Untitled diagram _ Mermaid Chart-2025-08-11-222616" src="https://github.com/user-attachments/assets/21e8f2cf-3702-490d-b339-9915163c67c0" />
 
 
 # 5. Glosario de términos
