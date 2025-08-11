@@ -137,7 +137,7 @@ Inicio de sesión → 2. Acceder a panel → 3. Revisar métricas → 4. Registr
 
 Diagrama de flujo: 
 
-<img width="2400" height="1200" alt="Untitled diagram _ Mermaid Chart-2025-08-11-222616" src="https://github.com/user-attachments/assets/21e8f2cf-3702-490d-b339-9915163c67c0" />
+<img width="2400" height="800" alt="Untitled diagram _ Mermaid Chart-2025-08-11-222616" src="https://github.com/user-attachments/assets/21e8f2cf-3702-490d-b339-9915163c67c0" />
 
 
 # 5. Glosario de términos
