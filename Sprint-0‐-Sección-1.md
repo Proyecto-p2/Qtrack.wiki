@@ -75,7 +75,7 @@ Juan Pablo Jiménez Quiroz ([jpjimenezq@eafit.edu.co](mailto:jpjimenezq@eafit.ed
 
 Diagrama de contexto:
 
-<img width="4800" height="600" alt="Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-08-11-222645" src="https://github.com/user-attachments/assets/0ded4ff3-9b2e-4052-a577-055dd5626208" />
+<img width="4800" height="400" alt="Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-08-11-222645" src="https://github.com/user-attachments/assets/0ded4ff3-9b2e-4052-a577-055dd5626208" />
 
 
 # 4. Descripción del proceso de interacción
