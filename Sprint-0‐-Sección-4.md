@@ -190,7 +190,10 @@ Volumen histórico anual: Aproximadamente 200.000 registros (incluyendo métrica
 
 * Atributos: id, tipo, mensaje, fecha, estado.
 
-Diagrama de clases: https://www.mermaidchart.com/app/projects/ef2b81d5-af53-40b4-9744-f14a5cc13b8a/diagrams/d1f4d1ed-ddda-4426-9182-2fd2c84d777e/version/v0.1/edit
+Diagrama de clases:
+
+<img width="1324" height="3840" alt="Qtrack clases _ Mermaid Chart-2025-08-13-033658" src="https://github.com/user-attachments/assets/ca595ac9-0ae7-4fa1-a09c-149904107ee5" />
+
 
 # 4. Descripción de los componentes del sistema
 
