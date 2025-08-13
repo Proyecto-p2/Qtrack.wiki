@@ -178,3 +178,9 @@ Diagrama de flujo:
 * Productividad individual: Rendimiento medido por cada integrante de la célula, según sus tareas y objetivos cumplidos.
 
 * Alertas tempranas: Notificaciones automáticas que advierten sobre problemas potenciales como subejecución, sobrecarga o costos elevados.
+
+
+# 6. Evidencia de ceremonias- Weekly
+
+
+
