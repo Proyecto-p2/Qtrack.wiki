@@ -16,7 +16,7 @@ El MVP se centrará en desarrollar una versión funcional básica de la solució
 
 * Carga de datos y configuración inicial
 
-* Carga de archivo con datos planeados por célula y talento para cada sprint.
+* Carga de datos planeados por célula y talento para cada sprint.
 
 * Definición de número de sprints por Q y puntos de sprint asignados.
 
