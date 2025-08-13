@@ -44,9 +44,9 @@
 
 * Debe generar alertas por sobrecarga de trabajo y costos excesivos.
 
-8. Carga de datos desde archivo
+8. Carga de datos de sprint
 
-* El sistema debe permitir cargar archivos Excel o CSV con información de planificación y resultados por sprint.
+* El sistema debe permitir cargar datos con información de planificación y resultados por sprint. Lo realiza el agile coach.
 
 9. Reportes y visualización de métricas
 
