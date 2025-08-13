@@ -262,6 +262,7 @@ Función: Proteger el acceso al sistema y garantizar que los datos se transmitan
 
 Tecnologías:
 BCrypt para encriptar contraseñas.
+JWT para los tokens
 
 5. Subsistema de Reportes y Visualización
 Función: Generar informes dinámicos y gráficos interactivos de rendimiento.
