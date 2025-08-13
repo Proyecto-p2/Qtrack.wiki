@@ -1,2 +1,3 @@
 # 1.User Story mapping:
 
+https://miro.com/welcomeonboard/RnlIMytQbG5GMHJIdEF6UmUrbmhZQTU0SDA5bHAxT1pjZUk4R1M0TWVMQzBMeFFEUjBORE1jeHVEcnJvVWpFQzFSTHVsaXkrUUV1SERmcG9SbFFnL3prMUtQanBIcGl1RFVNb3hQaUZuS1ZYUU5aU0NWSXdiblA3TkFSUW9naXlNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=199233108877
