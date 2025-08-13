@@ -184,3 +184,4 @@ Diagrama de flujo:
 
 
 
+![368074d8-897e-406c-a630-e538bb1fcef4](https://github.com/user-attachments/assets/ee68115c-a7ea-4af6-b64d-da01298becd8)
