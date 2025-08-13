@@ -24,7 +24,7 @@ La solución propuesta es una plataforma inteligente de gestión y análisis de 
 
 7. Generación de alertas de costos y proyecciones de desempeño mediante IA.
 
-8. Carga de archivos con la planificación por sprint y por talento para facilitar la integración de datos.
+8. Carga de datos con la planificación por sprint y por talento para facilitar la integración de datos.
 
 Con estas capacidades, la herramienta permitirá obtener métricas precisas, generar informes y alertas en tiempo real, y alinear la operación diaria de las células con los objetivos estratégicos de la organización, optimizando la productividad y controlando los costos.
 
@@ -60,8 +60,6 @@ Juan Pablo Jiménez Quiroz ([jpjimenezq@eafit.edu.co](mailto:jpjimenezq@eafit.ed
 * Front-end en React: Interfaz web para interacción con los usuarios.
 
 * Back-end en Next.js: Procesa la lógica de negocio, integra datos y gestiona la comunicación con la base de datos.
-
-* Herramientas de carga de datos (archivos Excel/CSV): Para importar planeaciones y resultados.
 
 * Módulo de IA: Genera proyecciones de rendimiento y posibles alertas predictivas.
 
