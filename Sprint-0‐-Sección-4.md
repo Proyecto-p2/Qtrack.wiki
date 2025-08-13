@@ -284,7 +284,7 @@ Correo electrónico: Nodemailer.
 
 # 5. Diagrama de componentes del sistema
 
-<img width="3401" height="3840" alt="Component diagram _ Mermaid Chart-2025-08-13-034044" src="https://github.com/user-attachments/assets/fe6134b7-8184-42e8-8b8c-fc1653b0bd7f" />
+Link: https://www.mermaidchart.com/app/projects/859ac1c9-32ab-4edb-bb6c-0a60e1e80826/diagrams/06a7a994-fd62-42e2-a17a-bddb8c027f87/version/v0.1/edit
 
 
 
