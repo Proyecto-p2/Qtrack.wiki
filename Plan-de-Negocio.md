@@ -102,11 +102,11 @@ Servicio asociado: Notificaciones automáticas que permiten anticiparse a riesgo
 
 Servicio asociado: Base de conocimiento histórico para análisis de tendencias y retroalimentación continua.
 
-**  4. Mercado objetivo 
+## 4. Mercado objetivo 
 
 El público y mercado objetivo de esta solución son principalmente empresas medianas y grandes que operan bajo metodologías ágiles y que estructuran su trabajo en células y tribus, con especial énfasis en sectores como tecnología, telecomunicaciones, consultoría, banca, seguros y servicios digitales, donde la innovación, la eficiencia en el uso del talento y la optimización de costos son factores estratégicos. Dentro de estas organizaciones, el sistema está orientado a roles como administradores o PMO, responsables de la gobernanza de procesos; Agile Coaches y Product Owners, encargados de la planificación, ejecución y seguimiento de equipos; y miembros de las células, quienes necesitan visibilizar su productividad individual y registrar sus avances diarios. A nivel directivo, también se convierte en una herramienta clave para gerentes y líderes estratégicos, al brindar métricas confiables y proyecciones predictivas que permiten tomar decisiones sobre capacidad, priorización y costos. De esta forma, el mercado objetivo son aquellas compañías que buscan no solo gestionar tareas, sino también alinear los objetivos estratégicos con la ejecución operativa, midiendo la contribución real de cada célula y talento, y anticipando riesgos mediante inteligencia artificial.
 
-** 5. Competencia 
+## 5. Competencia 
 
 
 | Competidor   | Descripción | Diferenciador de nuestra solución | Ventajas competitivas de nuestra empresa |
@@ -118,7 +118,7 @@ El público y mercado objetivo de esta solución son principalmente empresas med
 | **Monday.com** | Herramienta visual de gestión de proyectos con tableros personalizables, automatizaciones e integraciones. | Excelente en diseño visual y personalización, pero no mide métricas ágiles de productividad ni predice desempeño. | Ventaja en **alineación estratégica-operativa**, trazabilidad entre OKR y resultados reales de equipos, con **mayor innovación** en métricas y **costos más accesibles**. |
 
 
-** 6. 
+## 6. 
 
 
 
