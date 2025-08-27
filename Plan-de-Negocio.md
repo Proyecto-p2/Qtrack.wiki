@@ -243,7 +243,7 @@ El sector de gestión de proyectos está dominado por líderes consolidados como
 QTrack es una plataforma digital de gestión y control de proyectos diseñada para empresas de telecomunicaciones, tecnología y servicios que requieren optimizar el seguimiento de tareas, recursos y costos.
 Su principal propósito es facilitar la planificación y monitoreo de proyectos, mejorando la visibilidad sobre el avance y la productividad de los equipos.
 
-* Funcionalidades esenciales en la versión actual (MVP):
+**Funcionalidades esenciales en la versión actual (MVP):**
 
 - Registro y seguimiento de proyectos con hitos clave.
 
@@ -261,7 +261,7 @@ Su principal propósito es facilitar la planificación y monitoreo de proyectos,
 
 - Módulos de inteligencia predictiva (IA) para riesgos o tendencias.
 
-** Requisitos técnicos críticos:
+**Requisitos técnicos críticos:**
 
 Arquitectura web responsive basada en Next.js + FastAPI/Express.
 
@@ -273,7 +273,7 @@ Capacidad de integración futura con sistemas de terceros vía API REST.
 
 QTrack permite a las empresas reducir hasta un 20% el tiempo de seguimiento manual de proyectos, gracias a su interfaz clara y automatización básica de métricas, en comparación con métodos actuales (hojas de cálculo dispersas o herramientas demasiado complejas como Jira).
 
-** Diferenciadores clave: **
+**Diferenciadores clave:**
 
 - Precio accesible frente a soluciones tradicionales del mercado.
 
@@ -283,7 +283,7 @@ QTrack permite a las empresas reducir hasta un 20% el tiempo de seguimiento manu
 
 - Experiencia de uso intuitiva, reduciendo curva de aprendizaje para equipos no técnicos.
 
-** Credibilidad: **
+**Credibilidad:**
 El MVP ya está en fase de desarrollo con pruebas internas en entornos de telecomunicaciones, demostrando capacidad de consolidar información y reducir tareas repetitivas en la gestión de proyectos.
 
 ## 15. Ciclo de vida del producto
@@ -318,7 +318,7 @@ Política de actualizaciones: Releases trimestrales con nuevas funcionalidades m
 
 - Cambios en regulaciones de gestión de datos.
 
-** Estrategia de evolución o retiro: **
+**Estrategia de evolución o retiro:**
 
 - Incorporación progresiva de analítica predictiva con IA.
 
@@ -327,5 +327,9 @@ Política de actualizaciones: Releases trimestrales con nuevas funcionalidades m
 - En caso de baja adopción, transformación hacia un módulo complementario de sistemas ERP existentes.
 
 
+## 16. Cronograma
 
+## 17. Hitos clave
+
+## 18. Recursos necesarios
 
