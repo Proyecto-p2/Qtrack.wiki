@@ -120,6 +120,12 @@ El público y mercado objetivo de esta solución son principalmente empresas med
 
 ## 6. Objetivos a corto y largo plazo 
 
+| Horizonte de tiempo | Metas principales                                                                 | Estrategias clave                                                                                  |
+|----------------------|----------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
+| Corto plazo (1-2 años) | - Lanzar oficialmente el producto al mercado <br> - Expandirse a nuevos segmentos de clientes iniciales <br> - Posicionar la marca en su nicho | - Diseñar una estrategia de marketing digital agresiva <br> - Ofrecer precios más bajos para facilitar la adopción <br> - Innovar en funciones diferenciales que capten atención |
+| Mediano plazo (3-5 años) | - Lograr expansión a mercados regionales <br> - Aumentar participación en el mercado frente a competidores directos <br> - Integrar nuevas funciones avanzadas (analítica, IA) | - Fortalecer alianzas estratégicas con empresas del sector <br> - Escalar operaciones con infraestructura robusta <br> - Reforzar la innovación para diferenciarse continuamente |
+| Largo plazo (5+ años) | - Internacionalización de la plataforma <br> - Convertirse en referente líder en gestión de productividad y agilidad <br> - Consolidar una participación significativa en el mercado global | - Mantener precios competitivos frente a grandes players <br> - Innovar constantemente en IA, automatización y usabilidad <br> - Crear un ecosistema de productos y servicios complementarios |
+
 
 
 
