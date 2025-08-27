@@ -312,7 +312,7 @@ Métricas: Penetración en mercado objetivo, participación frente a competidore
 
 Política de actualizaciones: Releases trimestrales con nuevas funcionalidades mayores.
 
-** Riesgos de obsolescencia: **
+**Riesgos de obsolescencia:**
 
 - Aparición de competidores con IA nativa más avanzada.
 
