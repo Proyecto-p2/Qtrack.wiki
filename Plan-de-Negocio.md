@@ -167,7 +167,7 @@ El mercado global de software para gestión de proyectos fue valorado en aproxim
 
 Estos datos reflejan una demanda creciente, especialmente en estructuras basadas en metodologías ágiles, nubes, automatización, analítica avanzada e inteligencia artificial —todos rubros que Qtrack aborda directamente
 
-## Segmentación del Mercado:
+## 10. Segmentación del Mercado:
 Para orientar mejor la estrategia de Qtrack, se puede dividir el mercado en segmentos clave:
 **Por tamaño de empresas:**
 - Pymes en crecimiento, que requieren soluciones accesibles y escalables.
@@ -180,7 +180,7 @@ Para orientar mejor la estrategia de Qtrack, se puede dividir el mercado en segm
 **Por verticales de uso:**
 - Tecnología, consultoría, telecomunicaciones, manufactura y construcción, industrias con alto uso de PMOs y enfoque ágil
 
-## Clientes Objetivo:
+## 11. Clientes Objetivo (Buyer persona):
 **Buyer Persona 1: "Laura Gómez" – Jefa de Proyectos en una PyME Tecnológica**
 - Edad: 32 años
 - Cargo: Jefa de Proyectos de TI
@@ -225,7 +225,7 @@ Para orientar mejor la estrategia de Qtrack, se puede dividir el mercado en segm
 - Valora integraciones con ERP o CRM.
 - Tiene poder de decisión presupuestal y prioriza ROI.
 
-## Análisis de Competencia
+## 12. Análisis de Competencia
 El sector de gestión de proyectos está dominado por líderes consolidados como Jira, Asana, ClickUp, Monday.com, entre otros.
 
 **Fortalezas de estos competidores:** Amplia base de usuarios, interfaces robustas, integración con ecosistemas digitales establecidos (por ejemplo, Atlassian, Microsoft), opciones visuales avanzadas y precios variables según escala.
@@ -236,3 +236,7 @@ El sector de gestión de proyectos está dominado por líderes consolidados como
 - Herramientas insuficientes para comparar tareas planificadas versus no planificadas o ejecutar análisis por líneas de conocimiento —aspectos centrales que Qtrack soluciona con su enfoque especializado.
 
 **Oportunidad para Qtrack:** Ofrecer un producto con innovación en IA predictiva, trazabilidad granular, precios competitivos y accesibilidad para pymes. Esta propuesta de valor diferencial se alinea con necesidades reales del mercado latinoamericano y global.
+
+
+## 13. Productos y servicios
+
