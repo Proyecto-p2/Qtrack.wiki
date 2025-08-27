@@ -118,7 +118,9 @@ El público y mercado objetivo de esta solución son principalmente empresas med
 | **Monday.com** | Herramienta visual de gestión de proyectos con tableros personalizables, automatizaciones e integraciones. | Excelente en diseño visual y personalización, pero no mide métricas ágiles de productividad ni predice desempeño. | Ventaja en **alineación estratégica-operativa**, trazabilidad entre OKR y resultados reales de equipos, con **mayor innovación** en métricas y **costos más accesibles**. |
 
 
-## 6. 
+## 6. Objetivos a corto y largo plazo 
+
+
 
 
 
