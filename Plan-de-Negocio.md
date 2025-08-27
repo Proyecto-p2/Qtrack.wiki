@@ -140,25 +140,25 @@ Qtrack fue creado para dar solución a los problemas de gestión de proyectos qu
 
 ## Valores empresariales
 
-- Innovación constante
+- Innovación constante: 
 Buscamos siempre nuevas formas de mejorar la gestión de proyectos, incorporando tecnología y metodologías de vanguardia.
 
-- Transparencia
+- Transparencia: 
 Promovemos la claridad en la información, métricas y procesos para fortalecer la confianza de los clientes y equipos.
 
-- Orientación al cliente
+- Orientación al cliente:
 Cada desarrollo y mejora tiene como objetivo aportar valor real a las empresas y facilitar su trabajo diario.
 
-- Trabajo en equipo
+- Trabajo en equipo:
 Creemos en la colaboración como motor de la productividad y el crecimiento, tanto en nuestro equipo como en los clientes que usan la plataforma.
 
-- Responsabilidad y compromiso
+- Responsabilidad y compromiso:
 Cumplimos lo que prometemos, con ética, calidad y puntualidad en cada entrega.
 
-- Accesibilidad
+- Accesibilidad:
 Nos enfocamos en ofrecer una herramienta fácil de usar, escalable y al alcance de empresas de diferentes tamaños y sectores.
 
-- Adaptabilidad
+- Adaptabilidad:
 Nos ajustamos a los cambios del mercado y a las necesidades específicas de cada organización.
 
 
