@@ -36,6 +36,11 @@ Caso de prueba: se quiere registrar una célula y asociarla a una tribu, además
 <img width="1365" height="440" alt="image" src="https://github.com/user-attachments/assets/5f47579d-b709-424b-940d-6a184a1e47c0" />
 
 
+4. Relación con tribus: Al crearse la célula, se muestra una lista desplegable de las tribus disponibles para que la célula se asocie a una de ellas.
+
+
+<img width="455" height="387" alt="image" src="https://github.com/user-attachments/assets/b88ea524-6aaa-41cc-a25c-f57910be412e" />
+
 Conclusión: Se crean y se listan adecuadamente las células, además de actualizarse el dashboard.
 
 # US- 06- Configurar Células
