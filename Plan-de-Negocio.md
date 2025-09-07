@@ -329,6 +329,17 @@ Política de actualizaciones: Releases trimestrales con nuevas funcionalidades m
 
 ## 16. Cronograma
 
+# Cronograma de Sprints - Proyecto Qtrack
+
+| Sprint   | Semana | Fecha   | Entregable / Evaluación                              | Peso |
+|----------|--------|---------|------------------------------------------------------|------|
+| Sprint 0 | 4      | 06/08   | Definición de producto                               | 15%  |
+| Sprint 1 | 9      | 10/09   | MVP V1                                               | 25%  |
+| Sprint 2 | 13     | 16/10   | MVP V2                                               | 30%  |
+| Sprint 3 | 16     | 06/11   | Producto final                                       | 20%  |
+| Final    | 17     | 12/11   | Presentación final (con clientes) + evaluación de pares / PO | 10%  |
+
+
 ## 17. Hitos clave
 
 - Sprint 0 (3 de agosto de 2025): Definición del producto, del backlog y de de los requisitos funcionales y no funcionales.
