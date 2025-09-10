@@ -38,3 +38,12 @@ usuarios, creado_en
 <pre>
 usuario, correo, contraseña, nombre
 </pre>
+
+## Análisis de estático de código
+
+**Heramientas**
+
+* ESLint - Análisis Estático Principal
+* Prettier - Formateador de Código
+* TypeScript Compiler - Verificación de Tipos
+
