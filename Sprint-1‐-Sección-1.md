@@ -17,68 +17,19 @@ Frente a este reto, nuestro negocio desarrolla una plataforma inteligente de ges
 
 ## Productos/Servicios
 
-**1. Gestión de usuarios y roles**
+**Innovación y diferenciación de los productos/servicios**
 
-* Creación, edición y eliminación de usuarios.
-* Asignación de roles con permisos diferenciados: Administrador, Agile Coach y Miembro de célula.
-* Seguridad y control de accesos.
-- Servicio asociado: Administración de accesos y permisos centralizados para garantizar seguridad y trazabilidad en el uso del sistema.
+Qtrack se diferencia por ofrecer una plataforma inteligente de gestión de rendimiento que va más allá del simple seguimiento de tareas. A diferencia de las herramientas tradicionales, Qtrack integra análisis en tiempo real y métricas accionables que permiten a los administradores y miembros de los equipos tener visibilidad clara y dinámica de la productividad individual y colectiva.
 
-**2. Registro y gestión de tribus y células**
+La innovación radica en su capacidad para:
 
-* Registro de tribus a cargo del Administrador.
-* Asociación de células a cada tribu.
-* Registro de células por parte del Agile Coach, incluyendo integrantes, líneas de conocimiento y roles.
-- Servicio asociado: Organización jerárquica de equipos ágiles (tribus → células → integrantes), permitiendo mapear estructuras reales de la empresa.
+* Conectar la operación con la estrategia: alineando las tareas diarias con los objetivos estratégicos de la organización.
+* Detectar problemas de forma proactiva: alertas tempranas sobre subejecución, sobrecarga o costos innecesarios.
+* Brindar trazabilidad completa: seguimiento de la contribución real de cada miembro del equipo, facilitando la priorización y dimensionamiento de capacidades.
 
-**3. Configuración de sprints y Qs (quarters)**
+**Alineación con las necesidades del mercado objetivo**
 
-* Definición de la cantidad de sprints por Q.
-* Asignación de puntos de sprint a cada sprint.
-* Servicio asociado: Planificación de capacidad y esfuerzo de los equipos en ciclos de trabajo definidos.
-
-**4. Registro de objetivos y tareas**
-
-* Registro de objetivos planeados por sprint (Agile Coach).
-* Registro diario de objetivos cumplidos (Miembro de célula).
-* Distinción entre tareas planeadas y no planeadas.
-- Servicio asociado: Seguimiento de ejecución real frente a lo planificado, visibilizando desviaciones.
-
-**5. Medición de productividad**
-
-* Cálculo de productividad colectiva (célula / tribu).
-* Cálculo de productividad individual (cada miembro).
-- Servicio asociado: Métricas objetivas para evaluar desempeño tanto a nivel individual como colectivo.
-
-**6. Alertas tempranas**
-
-* Alertas de subejecución (cuando el rendimiento cae por debajo del esperado).
-* Alertas de sobrecarga de trabajo.
-* Alertas de costos excesivos.
-- Servicio asociado: Notificaciones automáticas que permiten anticiparse a riesgos y tomar decisiones preventivas.
-
-**7. Carga de datos de sprint**
-
-* Carga de información de planificación y resultados de cada sprint (Agile Coach).
-- Servicio asociado: Integración sencilla de datos operativos para alimentar el sistema sin fricción.
-
-**8. Reportes y visualización de métricas**
-
-* Reportes gráficos y tabulares de rendimiento.
-* Filtros por Q, sprint, célula o integrante.
-- Servicio asociado: Dashboard interactivo con indicadores clave para la toma de decisiones en tiempo real.
-
-**9. Proyecciones con IA**
-
-* Predicción del rendimiento de células o miembros a partir de datos históricos.
-* Identificación de riesgos futuros en desempeño y costos.
-- Servicio asociado: Inteligencia artificial predictiva que permite planear con anticipación y optimizar recursos.
-
-**10. Historial de rendimiento**
-
-* Almacenamiento del rendimiento histórico de células e integrantes.
-* Consulta para análisis comparativo y evolución en el tiempo.
-- Servicio asociado: Base de conocimiento histórico para análisis de tendencias y retroalimentación continua.
+El producto está claramente alineado con las necesidades de empresas que utilizan metodologías ágiles y requieren visibilidad precisa sobre la productividad de sus equipos. Qtrack responde a problemas frecuentes como la desconexión entre las herramientas de seguimiento y la operación real, la falta de trazabilidad y la dificultad para anticipar riesgos de rendimiento, ofreciendo soluciones que los competidores tradicionales no proporcionan de manera integral.
 
 ## Mercado objetivo
 
