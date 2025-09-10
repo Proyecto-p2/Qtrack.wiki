@@ -136,6 +136,22 @@ Caso de prueba: Se quiere añadir un integrante a la célula, con su nombre, rol
 
 Conclusión: Se pueden agregar correctamente miembros a las células con nombre, rol y línea de conocimiento.
 
+# US-07- Puntos de Sprint
+
+Caso de prueba: Validar que al configurar un Q se verifique su duración, cantidad de sprints que tendrá el Q y la duración de los mismos, y confirmar que se crea correctamente el Q 
+
+1.Dirigirse a la pestaña de "Sprints", donde se observa el botón de configurar Q y el Q que se encuentre activo en el momento.
+
+<img width="1919" height="913" alt="image" src="https://github.com/user-attachments/assets/58b7b6c1-a00b-4a7e-9b6f-e1b3e0ded205" />
+
+2. Al dar clic al botón "configurar Q" se despliega un panel donde se observan las caracterìsticas que tendrà el Q a crear, el usuario podrá seleccionar dichas características y en función de lo seleccionado se realizarán las validaciones correspondientes para asegurar la correcta definición del Q.
+
+<img width="1919" height="994" alt="image" src="https://github.com/user-attachments/assets/6af638c3-c9e5-420c-a73d-97dd00275fd6" />
+
+3. Al dar clic al botón "Guardar configuración de Q" se puede observar que se configura y guarda correctamente el Q con las características seleccionadas por el usuario y debidamente validadas por el sistema.
+
+<img width="1656" height="286" alt="image" src="https://github.com/user-attachments/assets/66c21fdd-2a00-4f37-acca-ffc70f659370" />
+
 # US-08- Puntos de Sprint
 
 Caso de prueba: Se quieren asignar los puntos planeados por sprint de un Q
