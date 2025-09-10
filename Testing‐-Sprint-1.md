@@ -138,7 +138,7 @@ Conclusión: Se pueden agregar correctamente miembros a las células con nombre,
 
 # US-07- Definición de Q
 
-Caso de prueba: Validar que al configurar un Q se verifique su duración, cantidad de sprints que tendrá el Q y la duración de los mismos, y confirmar que se crea correctamente el Q 
+Caso de prueba: Validar configuración completa de un Q (duración, cantidad de sprints y duración de cada sprint) 
 
 1.Dirigirse a la pestaña de "Sprints", donde se observa el botón de configurar Q y el Q que se encuentre activo en el momento.
 
