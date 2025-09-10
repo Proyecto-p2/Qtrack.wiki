@@ -29,7 +29,8 @@ Estado: Activo/Inactivo
 
 <img width="1588" height="728" alt="image" src="https://github.com/user-attachments/assets/12e18c65-a37f-4775-ab73-1adea6b77bef" />
 
-3. Editar usuario:
+# US- 02- Editar usuario
+1. Editar usuario:
 Los administradores pueden editar cualquier información del usuario, incluyendo cambio opcional de contraseña. Los campos se pre-cargan con la información actual.
 
 ✏️ Funcionalidades de edición:
