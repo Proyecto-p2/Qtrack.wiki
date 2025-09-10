@@ -43,6 +43,37 @@ Validación de datos únicos
 
 <img width="1586" height="736" alt="image" src="https://github.com/user-attachments/assets/dfe37316-2c74-42e5-9fc3-e4916cb95194" />
 
+# US- 03- Vista según rol
+
+Caso de prueba: Como Administrador, quiero que cada rol vea solo las funciones que le corresponden, garantizando control de vistas y API por permisos.
+
+1. Vista de Administrador:
+Al iniciar sesión con rol "admin", el usuario tiene acceso completo al sistema incluyendo gestión de usuarios, todas las configuraciones y funcionalidades administrativas.
+
+🔐 Funcionalidades visibles para Admin:
+
+Gestión de Usuarios (crear, editar, eliminar)
+Estadísticas completas del sistema
+Acceso a todas las secciones del sidebar
+Configuraciones avanzadas
+Reportes y analytics
+Gestión de roles y permisos
+
+<img width="1581" height="731" alt="image" src="https://github.com/user-attachments/assets/58a00855-336d-46f5-a8db-f15acc172579" />
+
+22. Vista de Usuario editor:
+Al iniciar sesión con rol "editor", se muestra la vista más básica con acceso solo a funcionalidades esenciales y su perfil personal.
+
+👤 Funcionalidades visibles para Usuario:
+
+Dashboard personal básico
+Su perfil y configuraciones personales
+Reportes de su área específica
+Sin acceso a: Gestión administrativa, configuraciones de sistema, datos de otros usuarios
+
+<img width="1590" height="708" alt="image" src="https://github.com/user-attachments/assets/0db0e693-c4c9-4fa0-afb1-8059227bbcd5" />
+
+
 # US- 04- Crear Tribus
 
 Caso de prueba: Se quiere crear una tribu con un nombre único, el nombre de su líder y una descripción, además debe tener la posibilidad de eliminar
