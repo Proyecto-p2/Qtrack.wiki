@@ -61,7 +61,7 @@ Gestión de roles y permisos
 
 <img width="1581" height="731" alt="image" src="https://github.com/user-attachments/assets/58a00855-336d-46f5-a8db-f15acc172579" />
 
-22. Vista de Usuario editor:
+2. Vista de Usuario editor:
 Al iniciar sesión con rol "editor", se muestra la vista más básica con acceso solo a funcionalidades esenciales y su perfil personal.
 
 👤 Funcionalidades visibles para Usuario:
