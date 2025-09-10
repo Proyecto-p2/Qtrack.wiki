@@ -3,6 +3,6 @@
 ## Estándares de nombramiento
 
 Funciones y valiares:
-<pre>'''
+<pre>
 const handleSubmit, setIsLoading, formData, showPassword
-'''</pre>
+</pre>
