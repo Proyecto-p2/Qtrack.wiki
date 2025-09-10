@@ -59,3 +59,34 @@ Caso de prueba: Se quiere añadir un integrante a la célula, con su nombre, rol
 
 
 Conclusión: Se pueden agregar correctamente miembros a las células con nombre, rol y línea de conocimiento.
+
+# US-08- Puntos de Sprint
+
+Caso de prueba: Se quieren asignar los puntos planeados por sprint de un Q
+
+1. Para poder asignar los puntos de los sprints en la planeación de un Q, primero se debe crear un Q para poder seleccionarlo en la pestaña de planificación.
+
+
+<img width="1919" height="869" alt="image" src="https://github.com/user-attachments/assets/dc35b307-3338-4a32-91d4-9e89424fee3c" />
+
+
+2. Luego en la pestaña de planificación se debe escoger el Q creado y seleccionar la tribu asociada que trabajara en este Q.
+
+
+<img width="1919" height="864" alt="image" src="https://github.com/user-attachments/assets/f4b1df29-e957-498d-bec5-06b4cdff30c4" />
+
+
+3. Se da en el boton que dice generar sprints.
+
+
+<img width="1919" height="864" alt="image" src="https://github.com/user-attachments/assets/68f0e5a3-f991-4973-afd1-05ab6aedc951" />
+
+
+
+4. Esto generara los sprints que fueron planificados en el Q y ahora se prodran editar cuantos puntos fueron planeados para cada sprint.
+
+
+<img width="1919" height="871" alt="image" src="https://github.com/user-attachments/assets/350cbab1-8a3c-42f7-823c-b09528a63a83" />
+
+
+Conclusión: Se pueden asignar los puntos planeados para cada sprint en la sesión y estos sprints se crean automaticamente dependiendo de la configuración al momento de crear el Q.
