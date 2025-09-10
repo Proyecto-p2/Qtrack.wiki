@@ -1,3 +1,47 @@
+# US- 01- Registrar usuario
+Caso de prueba: Se quiere registrar un nuevo usuario con información única (usuario, correo), datos personales completos y asignación de rol, además debe tener la posibilidad de editar y eliminar usuarios existentes.
+
+1. Listar usuarios:
+Al ir a gestión de usuarios (solo visible para administradores), se listarán todos los usuarios existentes del sistema con sus estadísticas resumidas y podremos acceder al botón de crear nuevo usuario.
+
+📊 Funcionalidades mostradas:
+
+Tarjetas de estadísticas (Total usuarios, Usuarios activos, por roles, etc.)
+Tabla con todos los usuarios (usuario, nombre, correo, rol, estado, fecha de creación)
+Filtros por rol y búsqueda
+Botones de editar y eliminar por cada usuario
+Botón principal "Nuevo Usuario"
+
+<img width="1572" height="730" alt="image" src="https://github.com/user-attachments/assets/4393d440-80f6-4f09-92dd-33d7597b5192" />
+
+
+2. Crear usuario:
+En el formulario modal, nos pedirá todos los campos obligatorios: nombre completo, nombre de usuario único, correo electrónico único, contraseña segura, rol del sistema y estado activo/inactivo.
+
+📝 Campos del formulario:
+
+Nombre Completo: Nombre y apellidos del usuario
+Usuario: Nombre de usuario único para login
+Correo: Email único para comunicaciones
+Contraseña: Mínimo 6 caracteres
+Rol: Admin, Usuario, Editor, Agile Coach
+Estado: Activo/Inactivo
+
+<img width="1588" height="728" alt="image" src="https://github.com/user-attachments/assets/12e18c65-a37f-4775-ab73-1adea6b77bef" />
+
+3. Editar usuario:
+Los administradores pueden editar cualquier información del usuario, incluyendo cambio opcional de contraseña. Los campos se pre-cargan con la información actual.
+
+✏️ Funcionalidades de edición:
+
+Actualización de datos personales
+Cambio de rol (solo administradores)
+Activar/desactivar usuario
+Cambio opcional de contraseña
+Validación de datos únicos
+
+<img width="1586" height="736" alt="image" src="https://github.com/user-attachments/assets/dfe37316-2c74-42e5-9fc3-e4916cb95194" />
+
 # US- 04- Crear Tribus
 
 Caso de prueba: Se quiere crear una tribu con un nombre único, el nombre de su líder y una descripción, además debe tener la posibilidad de eliminar
