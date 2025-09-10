@@ -47,3 +47,8 @@ usuario, correo, contraseña, nombre
 * Prettier - Formateador de Código
 * TypeScript Compiler - Verificación de Tipos
 
+## Extras
+
+**Branching del proyecto:** Trunk Based Development
+
+Utilizamos por facilidad Trunk Based Development por facilidad de fusionar pequeños o frecuentes cambios a la rama main y cada cambio viene desde un feature
