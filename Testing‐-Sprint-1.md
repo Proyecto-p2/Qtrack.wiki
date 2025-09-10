@@ -136,7 +136,7 @@ Caso de prueba: Se quiere añadir un integrante a la célula, con su nombre, rol
 
 Conclusión: Se pueden agregar correctamente miembros a las células con nombre, rol y línea de conocimiento.
 
-# US-07- Puntos de Sprint
+# US-07- Definición de Q
 
 Caso de prueba: Validar que al configurar un Q se verifique su duración, cantidad de sprints que tendrá el Q y la duración de los mismos, y confirmar que se crea correctamente el Q 
 
