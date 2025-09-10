@@ -41,7 +41,7 @@ usuario, correo, contraseña, nombre
 
 ## Análisis de estático de código
 
-**Heramientas**
+### Heramientas
 
 * ESLint - Análisis Estático Principal
 <pre>
@@ -218,3 +218,15 @@ module.exports = {
 **Branching del proyecto:** Trunk Based Development
 
 Utilizamos por facilidad Trunk Based Development por facilidad de fusionar pequeños o frecuentes cambios a la rama main y cada cambio viene desde un feature
+
+**Herramientas de seguridad**
+- **bcrypt**- Seguridad de Contraseñas
+Implementación segura para hashing de contraseñas
+
+- **Environment Variables Validation** - Protección de Configuración
+Validación y protección de variables de entorno
+
+- **Authentication/Authorization**
+1. Verificación de sesión en middleware
+2. Control de acceso basado en roles
+3. Tokens JWT seguros
