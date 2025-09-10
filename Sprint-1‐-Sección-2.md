@@ -13,7 +13,7 @@ Qtrack fue creado para dar solución a los problemas de gestión de proyectos qu
 
 ## Valores empresariales
 
-- **Innovación constante: **
+- **Innovación constante:**
 Buscamos siempre nuevas formas de mejorar la gestión de proyectos, incorporando tecnología y metodologías de vanguardia.
 
 - **Transparencia:** 
