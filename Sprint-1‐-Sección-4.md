@@ -20,9 +20,9 @@ Su principal propósito es facilitar la planificación y monitoreo de proyectos,
 
 **Requisitos técnicos críticos:**
 
-* Arquitectura web responsive basada en Next.js + FastAPI/Express.
-* Base de datos escalable (PostgreSQL o MySQL).
-* Capacidad de integración futura con sistemas de terceros vía API REST.
+- Arquitectura web responsive basada en Next.js + FastAPI/Express.
+- Base de datos escalable (PostgreSQL o MySQL).
+- Capacidad de integración futura con sistemas de terceros vía API REST.
 
 ## Propuesta de valor
 
@@ -43,21 +43,21 @@ El MVP ya está en fase de desarrollo con pruebas internas en entornos de teleco
 
 1. **Lanzamiento (0 – 12 meses)**
 
-**Objetivo:** Validación del MVP con empresas piloto.
-**Métricas:** Número de usuarios activos, feedback de usabilidad, primeras conversiones de pago.
-**Política de soporte:** Actualizaciones mensuales con mejoras menores y corrección de errores.
+- **Objetivo:** Validación del MVP con empresas piloto.
+- **Métricas:** Número de usuarios activos, feedback de usabilidad, primeras conversiones de pago.
+- **Política de soporte:** Actualizaciones mensuales con mejoras menores y corrección de errores.
 
 2. **Crecimiento (12 – 36 meses)**
 
-**Objetivo:** Escalar en PyMEs y primeras corporaciones.
-**Métricas:** Retención de clientes, tasa de adopción de nuevas funciones, reducción del churn.
-**Estrategia:** Integraciones con ERP/CRM y módulos de analítica avanzada.
+- **Objetivo:** Escalar en PyMEs y primeras corporaciones.
+- **Métricas:** Retención de clientes, tasa de adopción de nuevas funciones, reducción del churn.
+- **Estrategia:** Integraciones con ERP/CRM y módulos de analítica avanzada.
 
 3. **Madurez (36 – 60 meses)**
 
-**Objetivo:** Consolidación como solución líder en gestión de proyectos accesible y adaptable.
-**Métricas:** Penetración en mercado objetivo, participación frente a competidores directos, ingresos recurrentes mensuales (MRR).
-**Política de actualizaciones:** Releases trimestrales con nuevas funcionalidades mayores.
+- **Objetivo:** Consolidación como solución líder en gestión de proyectos accesible y adaptable.
+- **Métricas:** Penetración en mercado objetivo, participación frente a competidores directos, ingresos recurrentes mensuales (MRR).
+- **Política de actualizaciones:** Releases trimestrales con nuevas funcionalidades mayores.
 
 **Riesgos de obsolescencia:**
 
