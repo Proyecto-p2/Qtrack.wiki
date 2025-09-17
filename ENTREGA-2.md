@@ -29,3 +29,30 @@ Posicionar a QTrack como una solución accesible, intuitiva y escalable para la 
 * Equipo de ventas y soporte para la gestión de pruebas piloto y demostraciones.
 * Presupuesto inicial para publicidad digital dirigida (LinkedIn Ads, Google Ads).
 * Plataforma de análisis para medir métricas de conversión, engagement y adopción de la herramienta.
+
+# Ventas y distribución
+
+**Proceso de ventas:**
+
+1. **Captación de leads:** Generación de contactos a través de campañas digitales, participación en eventos y programas piloto en empresas de telecomunicaciones y tecnología.
+2. **Demostraciones personalizadas:** Presentación de la plataforma mediante sesiones en línea que muestren casos prácticos de gestión de proyectos.
+3. **Modelo freemium/piloto:** Entrega de acceso limitado o por tiempo definido a la plataforma para reducir la barrera de entrada y demostrar valor en un entorno real.
+4. **Conversión a cliente de pago:** Ofrecimiento de planes de suscripción mensuales o anuales con funcionalidades ampliadas y soporte dedicado.
+
+**Canales de distribución:**
+
+* **Web propia (canal principal):** La plataforma será accesible directamente desde el portal oficial de QTrack, donde los clientes podrán registrarse, iniciar sesión y gestionar sus suscripciones.
+* **Marketplace digital (opcional en fases futuras):** Inclusión en directorios de software o marketplaces especializados en soluciones de gestión empresarial (ej. GitHub Marketplace, AppSumo, o directorios SaaS).
+* **Distribución directa B2B:** Entrega del servicio mediante acuerdos comerciales directos con empresas interesadas, evitando intermediarios.
+
+**Entrega del servicio:**
+
+* **Acceso en la nube:** La plataforma funciona como un software-as-a-service (SaaS), accesible desde cualquier navegador sin necesidad de instalaciones locales.
+* **Soporte remoto:** Atención al cliente a través de chat, correo y documentación en línea, asegurando que los usuarios puedan resolver dudas rápidamente.
+* **Actualizaciones continuas:** Despliegue de mejoras y nuevas funcionalidades en la plataforma sin interrumpir la operación del cliente.
+
+**Enfoque estratégico:**
+
+* **Reducir complejidad de adquisición:** la contratación, el pago y el uso del producto se realizan íntegramente en línea.
+* **Asegurar escalabilidad:** los clientes pueden empezar con un plan básico y, a medida que crezcan sus necesidades, migrar a planes superiores sin cambiar de plataforma.
+* Mantener control de la experiencia del cliente: al centralizar la comercialización en la web oficial, se garantiza coherencia en la comunicación, precios y soporte.
