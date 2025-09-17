@@ -56,3 +56,40 @@ Posicionar a QTrack como una solución accesible, intuitiva y escalable para la 
 * **Reducir complejidad de adquisición:** la contratación, el pago y el uso del producto se realizan íntegramente en línea.
 * **Asegurar escalabilidad:** los clientes pueden empezar con un plan básico y, a medida que crezcan sus necesidades, migrar a planes superiores sin cambiar de plataforma.
 * Mantener control de la experiencia del cliente: al centralizar la comercialización en la web oficial, se garantiza coherencia en la comunicación, precios y soporte.
+
+# Estrategia de precios
+
+**1. Enfoque Cost-Plus (precio basado en costo + margen):**
+
+* Se asegura que el precio cubra el costo variable unitario (infraestructura en la nube, mantenimiento, soporte básico).
+* Se agrega un margen para financiar el desarrollo y actualizaciones futuras.
+* Útil como punto de referencia para garantizar sostenibilidad mínima del negocio.
+
+**2. Enfoque de Valor Percibido:**
+
+* El precio se define en función del ahorro de tiempo y la eficiencia que QTrack ofrece frente a alternativas como hojas de cálculo o herramientas demasiado complejas.
+* Para PyMEs, se enfatiza el ahorro de hasta 20% en tareas manuales de seguimiento.
+* Para grandes empresas, se destaca la reducción de sobrecostos y la trazabilidad granular en múltiples proyectos.
+
+**3. Enfoque de Paridad/Competencia:**
+
+* Los competidores (Asana, ClickUp, Jira, Monday) ofrecen precios desde  a 0 USD/usuario/mes.
+* QTrack se posiciona con planes más accesibles para PyMEs, evitando competir en complejidad, pero sí en usabilidad y costos.
+* La estrategia es mantener precios competitivos por debajo de los grandes jugadores, con valor agregado en simplicidad.
+
+**4. Modelo Freemium y Bundles (planes Free / Pro / Enterprise):**
+
+* **Free:** Acceso limitado a 1 proyecto, hasta 5 usuarios. Orientado a validar la utilidad de la plataforma sin costo inicial.
+* **Pro (PyMEs en crecimiento):** Desde –10 USD/usuario/mes. Incluye múltiples proyectos, reportes básicos de productividad y control de costos.
+* **Enterprise (corporaciones):** Precio personalizado (ej. 5–20 USD/usuario/mes). Incluye analítica avanzada, soporte dedicado e integraciones con ERP/CRM.
+
+**Hipótesis de disposición a pagar:**
+
+* **PyMEs (Laura Gómez):** Prefieren planes accesibles y claros, dispuestas a pagar entre  y 0 USD por usuario al mes si la herramienta realmente ahorra tiempo.
+* **Corporativos (Carlos Méndez):** Valoran escalabilidad e integración; dispuestos a pagar precios similares o superiores a los de la competencia (≥ 5 USD/usuario/mes) siempre que el ROI sea evidente.
+
+**Resumen de pricing:**
+
+* Precio siempre ≥ costo variable unitario (infraestructura cloud y soporte).
+* Entrada por modelo freemium para captar clientes y luego conversión a planes Pro/Enterprise.
+* Ajuste dinámico según retroalimentación del mercado y validación con empresas piloto.
