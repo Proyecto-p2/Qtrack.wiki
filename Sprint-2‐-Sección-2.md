@@ -64,7 +64,7 @@ Costos que dependen del número de clientes activos o suscripciones en la plataf
 | 11 | 22 | $6,600,000 | $2,740,000 | +$3,860,000 |
 | 12 | 24 | $7,200,000 | $2,880,000 | +$4,320,000 |
 
-➡ **Punto de equilibrio:** Se alcanza en el **mes 3**, con **6 clientes activos**.
+**Punto de equilibrio:** Se alcanza en el **mes 3**, con **6 clientes activos**.
 
 ---
 
