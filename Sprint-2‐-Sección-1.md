@@ -34,7 +34,7 @@ Modelo SaaS (Software as a Service) con suscripción mensual/anual.
 
 Tres niveles de servicio:
 
-   Básico: métricas esenciales y reportes manuales.
+    Básico: métricas esenciales y reportes manuales.
 
     Pro: métricas en tiempo real y alertas automáticas.
 
