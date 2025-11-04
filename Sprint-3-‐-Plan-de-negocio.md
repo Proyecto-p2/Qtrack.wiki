@@ -1,4 +1,3 @@
-# 🧩 Sprint 2 – Sección 2 (Extensión)
 ## Riesgos y Contingencias
 
 ### Identificación de Riesgos Principales
@@ -9,13 +8,6 @@
 | De adopción del usuario | Resistencia a usar la herramienta QTrack. | Medio | Alta | Capacitaciones y pilotos en células reales. |
 | De plazos y recursos | Sobrecarga del equipo técnico o retrasos por dependencias externas. | Alto | Media | Sprint buffer y priorización de tareas. |
 | Financiero / Negocio | Ingresos iniciales no cubren costos fijos en los primeros dos meses. | Alto | Media | Control de gastos, modelo freemium y captación temprana. |
-
-### Plan General de Contingencias
-1. Registro y monitoreo de riesgos con responsable asignado.  
-2. Revisión al cierre de cada sprint.  
-3. Buffer del 10–15 % del presupuesto.  
-4. Comunicación continua con stakeholders.  
-5. Planes alternativos: IA heurística, prueba gratuita y optimización de infraestructura.
 
 ---
 
@@ -48,9 +40,9 @@ Procesos compatibles con sprints, métricas y reportes.
 ### Conclusión General
 | Aspecto | Evaluación | Evidencia |
 |----------|-------------|-----------|
-| Técnico | ✅ Viable | Arquitectura moderna y equipo multidisciplinario. |
-| Operativo | ✅ Viable | Flujo ágil y adaptable. |
-| Económico | ✅ Viable | Punto de equilibrio en mes 3 y rentabilidad al cierre del año. |
+| Técnico |  Viable | Arquitectura moderna y equipo multidisciplinario. |
+| Operativo |  Viable | Flujo ágil y adaptable. |
+| Económico |  Viable | Punto de equilibrio en mes 3 y rentabilidad al cierre del año. |
 
 > **Conclusión final:**  
 > QTrack es un proyecto viable técnica, económica y operativamente.  
