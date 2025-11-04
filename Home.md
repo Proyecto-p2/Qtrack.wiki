@@ -1,6 +1,7 @@
-Welcome to the Qtrack wiki!
+# Welcome to the Qtrack wiki!
 
-[Spint 0](Sprint 0 - Indice)
-[Spint 1](Sprint 1 - Indice)
-[Spint 2](Sprint 2 - Indice)
-[Spint 3](Sprint 4 - Indice)
+## Entregables Sprints
+1. [Spint 0](Sprint 0 - Indice)
+2. [Spint 1](Sprint 1 - Indice)
+3. [Spint 2](Sprint 2 - Indice)
+4. [Spint 3](Sprint 4 - Indice)
