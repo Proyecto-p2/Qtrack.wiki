@@ -1,4 +1,4 @@
-- Sección 4
+# Sección 4
 
 # Producto o servicio
 
