@@ -23,5 +23,5 @@
 4. Descripción de los componentes del sistema
 5. Diagrama de componentes del sistema
 
-## [Sección 5](SpringSeccion5)
+## [Sección 5](Spring0Seccion5)
 1. Prototipo del sistema
