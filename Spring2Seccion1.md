@@ -1,6 +1,6 @@
 # Sección 1
 
-###  Estrategia de Marketing y ventas
+#  Estrategia de Marketing y ventas
 
 # Público objetivo:
 Empresas medianas y grandes que operan bajo metodologías ágiles (Scrum, Kanban, SAFe), especialmente en sectores como tecnología, telecomunicaciones, banca, seguros, consultoría y servicios digitales. Los principales usuarios son administradores, Agile Coaches, Product Owners y líderes de célula que buscan visibilidad sobre la productividad y eficiencia de sus equipos.
