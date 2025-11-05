@@ -12,4 +12,4 @@
 1. Manual
 
 ## [Despliegue](Spring3Despliegue)
-1. URL: [QTRACK APP](qtrack-production.up.railway.app)
+1. URL: qtrack-production.up.railway.app 
