@@ -1,7 +1,7 @@
 # Pruebas de Usabilidad
 
 ## Pruebas de usabilidad anteriores
-[Pruebas anteriores](https://github.com/Proyecto-p2/Qtrack/wiki/Sprint-2%E2%80%90-Planteamiento-de-protocolo-de-pruebas-de-usabilidad)
+[Pruebas anteriores](https://github.com/Proyecto-p2/Qtrack/wiki/Spring2PlanamientoDeProtocolo)
 
 ## 6. Carga Automática de Datos desde Excel
 
